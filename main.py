@@ -4,7 +4,7 @@
 
 import os
 
-LINE = "Verdict: the food is late, the doors are shut, the laptop is my bed — and the 3am zoomies are his only good shift."
+LINE = "Verdict: food late, doors shut, laptop's my bed, 3am zoomies his only good shift. I complained. He framed it."
 
 def main():
     os.makedirs("/output", exist_ok=True)

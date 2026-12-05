@@ -8,11 +8,11 @@ Entry for the [make.fun bounty "One Line Only: Your Cat's Honest Review of You"]
 
 ## The line
 
-> Verdict: the food is late, the doors are shut, the laptop is my bed — and the 3am zoomies are his only good shift.
+> Verdict: food late, doors shut, laptop's my bed, 3am zoomies his only good shift. I complained. He framed it.
 
 ## How it works
 
-`main.py` (Python 3, standard library only, no network) writes that single line to `/output/entry.txt`. The line is 114 characters — inside the 1–120 character gate — and is deterministic: every run writes the exact same bytes.
+`main.py` (Python 3, standard library only, no network) writes that single line to `/output/entry.txt`. The line is 109 characters — inside the 1–120 character gate — and is deterministic: every run writes the exact same bytes.
 
 The joke: the cat is not the pet, it is the boss doing a performance review. The food service is late, the doors stay shut, the laptop has already been claimed as the cat's bed — and the 3am zoomies, the one thing humans complain about, are the human's *only good shift*.
 
